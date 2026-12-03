@@ -471,6 +471,90 @@ button.b.bad{background:var(--bad);border-color:var(--bad);color:var(--surface)}
 .side .obrasel .nota{font-size:11.5px;color:var(--side-muted);line-height:1.4}
 body.so-ver [data-act=novo],body.so-ver [data-act=grade],body.so-ver [data-act=editar],body.so-ver [data-act=excluir],body.so-ver [data-act=assumir],body.so-ver [data-act=pz],body.so-ver [data-to],body.so-ver #btnNovaRestricao,body.so-ver .cad-add,body.so-ver [data-cad-del],body.so-ver [data-del-restricao]{display:none!important}
 body.so-ver button.chk{cursor:default}
+/* ---- Controle de pedidos: sub-abas (desenho do artifact Pedidos de Material) ---- */
+.ps-tabs{max-width:none;align-items:center;margin-bottom:14px}.ps-exchip{margin-right:6px}
+.ps-form3 input,.ps-form3 select,.ps-dig textarea,.ps-nums input,.ps-filtros select,.ps-passo input,.ps-in input,.ps-in select,.ps-fbar .busca input,.ps-bh .busca input,.ps-ped input{font:14px var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 11px}
+.ps-form3 input,.ps-form3 select,.ps-nums input,.ps-filtros select{width:100%}
+.ps-ped .ps-in input{width:92px;padding:3px 7px;font-size:12px}
+.ps-form3 input:focus-visible,.ps-form3 select:focus-visible,.ps-dig textarea:focus-visible,.ps-nums input:focus-visible,.ps-in input:focus-visible{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)}
+.ps-fbar .busca input,.ps-bh .busca input{width:100%;padding-left:12px}
+.ps-form3 .campo,.ps-nums .campo,.ps-filtros .campo{display:flex;flex-direction:column;margin-bottom:12px}
+.ps-form3 label,.ps-nums label,.ps-filtros label{margin:0 0 6px;font-size:12px;font-weight:600;color:var(--ink-2)}
+.ps-ex{margin:0 0 14px;padding:8px 12px;border-radius:10px;font-size:12.5px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));color:color-mix(in srgb,var(--warn) 80%,var(--ink));border:1px solid color-mix(in srgb,var(--warn) 25%,var(--surface))}
+.ps-sp{flex:1;min-width:0}
+.ps-bh{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.ps-tag{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--ink-2)} .ps-tag i{width:8px;height:8px;border-radius:3px;background:var(--c)}
+.ps-av{width:22px;height:22px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:inline-grid;place-items:center;font-size:10px;font-weight:700;flex:none}
+.ps-in{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);font-weight:600}
+.ps-in input,.ps-in select{width:auto;padding:5px 9px;font-size:12.5px}
+.ps-chips{display:flex;gap:5px;flex-wrap:wrap}
+.ps-ck{display:inline-flex;align-items:center;gap:6px;font-size:13px;margin:0;font-weight:400}
+.ps-kstrip{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.ps-ks{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:7px 14px;font:inherit;color:inherit;cursor:pointer;box-shadow:var(--shadow)}
+.ps-ks:hover{border-color:var(--accent)} .ps-ks b{font-size:18px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums} .ps-ks span{font-size:12px;color:var(--muted)}
+.ps-ks.al{border-color:color-mix(in srgb,var(--bad) 40%,var(--line))} .ps-ks.al b{color:var(--bad)}
+.ps-atn{border:1px solid var(--line);border-radius:11px;background:var(--surface);box-shadow:var(--shadow);margin-bottom:12px}
+.ps-atn-h{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;padding:9px 14px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer;text-align:left;min-width:0}
+.ps-atn-h .m{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ps-att{padding:0 14px 8px} .ps-att-i{display:flex;gap:12px;align-items:center;padding:10px 2px;border-top:1px solid var(--line-2)}
+.ps-att-i .pt{width:9px;height:9px;border-radius:50%;flex:none;background:var(--c)} .ps-att-i .t{font-weight:600;font-size:13px}
+.ps-fbar{padding:10px 12px;margin-bottom:12px} .ps-fbar-r{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ps-filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:2px 12px;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.ps-qd{padding:14px 14px 8px}
+.ps-board{display:flex;gap:14px;overflow-x:auto;padding:2px 2px 16px;align-items:flex-start}
+.ps-col{--c:var(--accent);flex:0 0 250px;width:250px;padding:0 10px 12px;gap:9px;display:flex;flex-direction:column;border:1px solid color-mix(in srgb,var(--c) 32%,var(--surface));border-top:0;border-radius:14px;background:color-mix(in srgb,var(--c) 10%,var(--surface));box-shadow:0 2px 8px color-mix(in srgb,var(--c) 16%,transparent)}
+.ps-col.vazia{flex-basis:150px;width:150px;padding-bottom:10px;border-style:dashed;background:color-mix(in srgb,var(--c) 5%,var(--surface));box-shadow:none}
+.ps-col-h{margin:0 -10px;padding:0 13px;height:52px;display:flex;align-items:center;gap:8px;color:#fff;border-radius:13px 13px 0 0;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 86%,#000),color-mix(in srgb,var(--c) 64%,#000))}
+.ps-col-h .pt{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.28);flex:none}
+.ps-col-h b{flex:1;min-width:0;font-size:11px;letter-spacing:.06em;text-transform:uppercase;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ps-col-h .qt{background:rgba(255,255,255,.24);border-radius:10px;padding:0 8px;font-size:12px;font-weight:700;flex:none}
+.ps-col-s{font-size:11px;color:color-mix(in srgb,var(--c) 55%,var(--ink));padding:0 2px}
+.ps-kc{--c:var(--accent);position:relative;overflow:hidden;background:var(--surface);border:1px solid color-mix(in srgb,var(--c) 16%,var(--line));border-radius:9px;padding:8px 10px 8px 13px;display:flex;flex-direction:column;gap:6px;font-size:13px;box-shadow:var(--shadow)}
+.ps-kc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c)} .ps-kc.emerg::before{background:var(--bad);width:4px}
+.ps-kc.parado{border-color:color-mix(in srgb,var(--bad) 45%,var(--line))}
+.ps-kc-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;row-gap:3px} .ps-kc-t{font-weight:600;line-height:1.35;font-size:12.5px}
+.ps-kc-f{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ps-ar{display:inline-flex;margin-right:-4px} .ps-ar .ic{padding:1px 5px}
+.ps-leg{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:4px}
+.ps-leg i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.ps-leg i.lg-d{background:var(--surface);border:1px solid var(--line)} .ps-leg i.lg-s{background:var(--accent)} .ps-leg i.lg-j{background:repeating-linear-gradient(135deg,var(--surface-2),var(--surface-2) 3px,var(--line) 3px,var(--line) 6px);border:1px solid var(--line)} .ps-leg i.lg-k{background:var(--st5);border-radius:50%}
+.ps-form3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px 16px}
+.ps-dig summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:600;margin-top:2px} .ps-dig-r{display:flex;gap:12px;align-items:flex-end;margin-top:8px} .ps-dig-r textarea{flex:1;min-height:60px}
+.ps-mapa{padding-top:14px}
+.ps-rail{position:sticky;top:0;z-index:4;display:flex;gap:6px;align-items:center;overflow-x:auto;padding:9px 2px;background:var(--surface);border-bottom:1px solid var(--line-2);margin:8px -2px 6px}
+.ps-rq{min-width:36px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);cursor:pointer;font:600 12.5px var(--sans);color:var(--ink-2)} .ps-rq:hover{border-color:var(--accent);color:var(--accent)}
+.ps-quadra{margin-top:16px} .ps-q-h{display:flex;align-items:center;gap:10px;margin-bottom:8px} .ps-q-h h3{font-size:14px;font-weight:600;margin:0}
+.ps-casas{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px;user-select:none}
+.ps-casa{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:48px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;cursor:pointer;padding:2px;font-family:var(--sans)}
+.ps-casa b{font-size:14px;font-weight:600;line-height:1} .ps-casa small{font-size:9.5px;color:var(--muted);line-height:1}
+.ps-casa:hover:not(:disabled){border-color:var(--accent)}
+.ps-casa.sel{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)} .ps-casa.sel small{color:inherit;opacity:.85}
+.ps-casa.ja{background:repeating-linear-gradient(135deg,var(--surface-2),var(--surface-2) 6px,var(--line-2) 6px,var(--line-2) 12px);color:var(--muted);cursor:not-allowed;opacity:.8}
+.ps-casa.sk::after{content:"";position:absolute;top:4px;right:4px;width:6px;height:6px;border-radius:50%;background:var(--st5)}
+.ps-casa.k{background:var(--kc);border-color:var(--kc);color:#fff} .ps-casa.k b{color:#fff;font-weight:700} .ps-casa.k small{color:#fff;font-weight:800;font-size:11px}
+.ps-casa.sk2{border:2px dashed var(--st5);background:color-mix(in srgb,var(--st5) 12%,var(--surface))} .ps-casa.sk2 small{color:var(--st5);font-weight:800}
+.ps-selbar{position:sticky;bottom:12px;z-index:6;display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow-2);margin-top:16px}
+.ps-sb-i{display:flex;align-items:baseline;gap:8px} .ps-sb-n{font-size:26px;color:var(--accent);line-height:1;font-weight:600}
+.ps-sol{--c:var(--accent);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:9px 12px;display:flex;flex-direction:column;gap:3px;margin-top:8px;background:var(--surface)}
+.ps-sc-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
+.ps-trk{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-top:2px} .ps-trk i{height:6px;border-radius:3px;background:var(--line)} .ps-trk i.f{background:var(--c)} .ps-trk i.a{background:var(--c);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 28%,transparent)}
+.ps-trk-l{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.ps-ped{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:4px;padding-top:6px;border-top:1px dashed var(--line)}
+.ps-mestre{display:grid;grid-template-columns:minmax(280px,360px) minmax(0,1fr);gap:18px;align-items:start}
+.ps-fila{display:flex;flex-direction:column;gap:10px} .ps-fila-it{display:flex;flex-direction:column;gap:10px}
+.ps-fi{--c:var(--accent);text-align:left;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:11px 12px;display:flex;flex-direction:column;gap:5px;cursor:pointer;font:inherit;color:inherit;width:100%}
+.ps-fi:hover{border-color:var(--c)} .ps-fi.on{background:var(--accent-soft);border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 25%,transparent)}
+.ps-fi-t{display:flex;align-items:center;justify-content:space-between;gap:8px} .ps-fi-n{font-weight:600;font-size:13.5px}
+.ps-nums{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;border-top:1px dashed var(--line);padding-top:10px} .ps-nums .campo{margin:0;width:200px}
+.ps-tk td:nth-child(2){min-width:230px} .ps-tk td.kb{border-left:4px solid var(--c);width:34px;padding-right:0} .ps-tk .kit-n{font-size:12.5px;line-height:1.3}
+.ps-mapa-grid{display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;align-items:start;margin-top:8px}
+.ps-legk{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:10px;padding:8px 12px 10px;background:var(--surface-2);position:sticky;top:10px;max-height:calc(100vh - 100px);overflow:auto}
+.ps-lg-i{--kc:var(--muted);display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:4px 8px;min-width:0} .ps-lg-i .t{flex:1;min-width:0;font-size:12.5px;line-height:1.3}
+.ps-sw{flex:none;width:26px;height:26px;border-radius:7px;display:grid;place-items:center;font:800 12px var(--sans);background:var(--kc,var(--muted));border:2px solid var(--kc,var(--muted));color:#fff}
+.ps-sw.nok{background:color-mix(in srgb,var(--st5) 12%,var(--surface));color:var(--st5);border-style:dashed}
+.ps-kp{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0} .ps-kp>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:150px;box-shadow:var(--shadow)} .ps-kp b{font-size:22px;display:block;line-height:1.1} .ps-kp span{color:var(--muted);font-size:12.5px}
+.ps-passo{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface-2);margin-top:12px}
+@media (max-width:1100px){ .ps-mestre,.ps-mapa-grid{grid-template-columns:minmax(0,1fr)} .ps-legk{position:static;max-height:none} }
 .cad-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 18px;max-width:980px}
 .cad-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;font:600 12.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);cursor:pointer;margin-bottom:-1px}
 .cad-tabs button:hover{color:var(--ink)}
@@ -1607,7 +1691,8 @@ function renderOutras(){
   var k=CURRENT_SCREEN;
   /* guarda a rolagem das tabelas e da página, para o redesenho não jogar tudo de volta ao início */
   var sc=[].map.call(document.querySelectorAll('.tab.tbl'),function(t){return [t.scrollLeft,t.scrollTop]}),wx=window.scrollX,wy=window.scrollY,mesma=(ULT_TELA===k);
-  $('#main').innerHTML=barraHtml(k)+(UI[k].pz?(k==='projetos'?prazosHtml():k==='licglpi'?prazosSupHtml():k==='flows'?prazosFlowHtml():''):'')+formHtml(k)+gradeHtml(k)+'<div id="acomp-lista">'+listaHtml(k)+'</div>';
+  var corpo=(k==='pedidos'&&PS.sub!=='pedidos')?psConteudo():(barraHtml(k)+(UI[k].pz?(k==='projetos'?prazosHtml():k==='licglpi'?prazosSupHtml():k==='flows'?prazosFlowHtml():''):'')+formHtml(k)+gradeHtml(k)+'<div id="acomp-lista">'+listaHtml(k)+'</div>');
+  $('#main').innerHTML=(k==='pedidos'?psBarra():'')+corpo;
   shell();
   if(mesma){[].forEach.call(document.querySelectorAll('.tab.tbl'),function(t,i){if(sc[i]){t.scrollLeft=sc[i][0];t.scrollTop=sc[i][1]}});window.scrollTo(wx,wy)}
   ULT_TELA=k;
@@ -1873,6 +1958,181 @@ document.addEventListener('click',function(e){
     else{it.prazos=it.prazos||{};it.prazos[i]=v}
     renderOutras();
   });
+});
+/* ---------- Controle de pedidos: sub-abas do artifact "Pedidos de Material" ----------
+   Esqueletos no mesmo desenho do artifact, com dados de EXEMPLO (nada é lido nem gravado no banco ainda). A sub-aba "Pedidos" é a lista de hoje. */
+var PS_ABAS=[['pedidos','Pedidos'],['painel','Painel'],['solicitar','Solicitar'],['acomp','Acompanhamento'],['lista','Lista de Materiais'],['kits','Kits']];
+var PS={sub:'pedidos',board:'pedidos',atencao:false,filtros:false,cat:'Bancada',kitsSub:'kits',lm:0,sel:{},acompSit:'andamento'};
+var PS_ETAPAS=['LISTA DE MATERIAL ENVIADA','PEDIDO FEITO','PEDIDO APROVADO','EM COTAÇÃO','COTAÇÃO APROVADA','OC EMITIDA','OC ENVIADA PARA LOGÍSTICA'];
+var PS_FRASES=['Lista de material enviada. O planejamento ainda não fez o pedido.','Pedido feito no UAU. Aguardando aprovação.','Pedido aprovado. Aguardando cotação.','Pedido em cotação.','Cotação aprovada. Aguardando a emissão da OC.','OC emitida. Aguardando o envio para a logística.','OC enviada para a logística. Material a caminho da obra.'];
+var PS_CATS=['Impermeabilização','Rampa Paver','Bancada','Churrasqueira'];
+var PS_CORES=['#7a1f2b','#2a5d91','#17794a','#8c6000','#6b4bb5','#0f7d86','#a14a1d'];
+function psCor(cat){return PS_CORES[Math.max(0,PS_CATS.indexOf(cat))%PS_CORES.length]}
+function psIni(n){return String(n||'?').trim().split(/\s+/).map(function(p){return p[0]}).join('').slice(0,2).toUpperCase()}
+function psChipTipo(t){var c={EMERGENCIAL:'bad',COMPLEMENTO:'info','REGULARIZAÇÃO':'warn'}[t]||'';return '<span class="chip '+c+'">'+restricaoEsc(t)+'</span>'}
+function psChipEst(e){return '<span class="chip" style="--c:var(--st'+e+')"><i class="pt"></i>'+PS_ETAPAS[e]+'</span>'}
+/* dados de exemplo */
+var PS_SOLS=[
+ {cat:'Bancada',faixa:'04-01 A 04-12',casas:12,eng:'VIKTOR',tipo:'REGULARIZAÇÃO',d:1,etapa:0,resp:'ANA'},
+ {cat:'Rampa Paver',faixa:'QD 04',casas:20,eng:'VIKTOR',tipo:'EMERGENCIAL',d:6,etapa:0,resp:''},
+ {cat:'Bancada',faixa:'05-10 A 05-20',casas:11,eng:'IURY',tipo:'REGULAR',d:0,etapa:0,resp:''},
+ {cat:'Impermeabilização',faixa:'05-11 A 05-14',casas:4,eng:'GABRIEL',tipo:'COMPLEMENTO',d:7,etapa:1,resp:'ANA',num:'1731',ins:3},
+ {cat:'Rampa Paver',faixa:'05-05 A 05-10',casas:6,eng:'IURY',tipo:'REGULAR',d:9,etapa:3,resp:'CAROLINE',num:'1720',ins:1,cot:'1950'},
+ {cat:'Impermeabilização',faixa:'05-01 A 05-04',casas:4,eng:'IURY',tipo:'REGULAR',d:8,etapa:5,resp:'CAROLINE',num:'1714',ins:3,cot:'1474',oc:'3012'},
+ {cat:'Impermeabilização',faixa:'01-01 A 01-10',casas:10,eng:'GABRIEL',tipo:'REGULAR',d:11,etapa:6,resp:'ANA',num:'1703',ins:3,cot:'1424',oc:'3055'}];
+var PS_INSUMOS=[['I000248','ARGAMASSA POLIMERICA IMPERMEABILIZANTE','KG',31.38],['I018753','MEMBRANA IMPERMEABILIZANTE ELÁSTICA','KG',12.5],['I000221','ADITIVO IMPERMEABILIZANTE DE PEGA NORMAL','L',1.2],['I900001','PAVER INTERTRAVADO 20X10X6 CM','M2',14],['I900002','GUIA DE RAMPA 05 CM','UN',6],['I900003','TELA SOLDADA PARA RAMPAS','UN',1],['I900020','BANCADA GRANITO CINZA ANDORINHA 2 CM','M2',2.55],['I900021','CUBA DE AÇO INOX DE EMBUTIR','UN',1],['I900022','TESTEIRA DE GRANITO 10 CM','M',3.5],['I900023','MÃO FRANCESA PARA BANCADA','UN',6]];
+var PS_KITS=[
+ {c:'1',nome:'KIT BANCADA: SB-4Q3S-FC0',rev:'R02',v:1,est:'Kit validado',cls:'ok',cor:'#2a5d91',regra:'Tipologia: SB-4Q3S · Fachada: FC0 · Piscina: NÃO',ins:4,casas:7},
+ {c:'2',nome:'KIT BANCADA: SB-4Q3S-FC1',rev:'R01',v:1,est:'Validação projetos',cls:'info',cor:'#17794a',regra:'Tipologia: SB-4Q3S · Fachada: FC1',ins:4,casas:6},
+ {c:'3',nome:'KIT BANCADA: TR-3Q1S-FC2',rev:'R01',v:1,est:'Validação obra',cls:'warn',cor:'#8c6000',regra:'Tipologia: TR-3Q1S · Fachada: FC2',ins:4,casas:5},
+ {c:'4',nome:'KIT BANCADA: SB-2Q2S-FC1',rev:'R01',v:1,est:'Devolvido',cls:'bad',cor:'#6b4bb5',regra:'Tipologia: SB-2Q2S · Fachada: FC1',ins:4,casas:4},
+ {c:'5',nome:'KIT BANCADA: SB-4Q3S-FC2',rev:'R01',v:1,est:'Validação pós-execução',cls:'info',cor:'#0f7d86',regra:'Tipologia: SB-4Q3S · Fachada: FC2',ins:4,casas:6},
+ {c:'6',nome:'KIT BANCADA: TR-3Q1S-FC0',rev:'R01',v:1,est:'Kit confirmado',cls:'ok',cor:'#a14a1d',regra:'Tipologia: TR-3Q1S · Fachada: FC0',ins:4,casas:5}];
+var PS_TIPS=['SB-4Q3S','TR-3Q1S','SB-2Q2S'];
+function psCasas(){var a=[];['01','04','05'].forEach(function(q,qi){for(var l=1;l<=20;l++){var lote=('0'+l).slice(-2),tip=PS_TIPS[(l+qi)%3],k=(l+qi)%7;a.push({q:q,lote:lote,cod:q+'-'+lote,tip:tip,fac:'FC'+((l*2+qi)%3),gourmet:(tip==='SB-4Q3S'&&l%2===0)?(l%4===0?'GOURMET II':'GOURMET I'):'',piscina:l%5===0?'PISC.DECK':'NÃO',kit:k===6?'':String(k+1),ja:(q==='04'&&l<=4)})}});return a}
+var PS_CASAS=psCasas();
+function psExemplo(){return ''}
+function psBarra(){
+  return '<div class="cad-tabs ps-tabs" role="tablist" aria-label="Sub-abas de pedidos">'+PS_ABAS.map(function(a){return '<button type="button" role="tab" data-psub="'+a[0]+'" class="'+(PS.sub===a[0]?'on':'')+'" aria-selected="'+(PS.sub===a[0])+'">'+a[1]+'</button>'}).join('')+(PS.sub!=='pedidos'?'<span class="ps-sp"></span><span class="chip warn ps-exchip" title="Esta sub-aba ainda não está ligada ao banco: o que aparece aqui é exemplo e não é salvo.">Dados de exemplo</span>':'')+'</div>';
+}
+function psConteudo(){
+  var f={painel:psPainel,solicitar:psSolicitar,acomp:psAcomp,lista:psLista,kits:psKits}[PS.sub];
+  return psExemplo()+(f?f():'');
+}
+/* ---- Painel ---- */
+function psCartaoSol(s,botao){
+  var w=0;return '<article class="ps-kc'+(s.tipo==='EMERGENCIAL'?' emerg':'')+'" style="--c:'+psCor(s.cat)+'"><div class="ps-kc-top"><span class="ps-tag"><i></i>'+restricaoEsc(s.cat)+'</span>'+(s.tipo!=='REGULAR'?psChipTipo(s.tipo):'')+'<span class="ps-sp"></span><span class="m">'+(s.d===0?'hoje':s.d+' d')+'</span></div>'
+   +'<div class="ps-kc-t">'+restricaoEsc(s.faixa)+' <span class="m">· '+s.casas+' casas</span></div><div class="ps-kc-f"><span class="ps-av">'+restricaoEsc(psIni(s.eng))+'</span><span class="m">'+restricaoEsc(s.eng)+'</span>'+(s.resp?'<span class="m">→ '+restricaoEsc(s.resp)+'</span>':'')+'<span class="ps-sp"></span>'+(botao||'')+'</div></article>';
+}
+function psCartaoPed(s){
+  var parado=s.etapa<6&&s.d>=5;
+  return '<article class="ps-kc'+(s.tipo==='EMERGENCIAL'?' emerg':'')+(parado?' parado':'')+'" draggable="false" style="--c:'+psCor(s.cat)+'"><div class="ps-kc-top"><span class="ps-tag"><i></i>'+restricaoEsc(s.cat)+'</span>'+(s.tipo!=='REGULAR'?psChipTipo(s.tipo):'')+'<span class="ps-sp"></span><span class="cod">#'+s.num+'</span></div>'
+   +'<div class="ps-kc-t">'+restricaoEsc(s.faixa)+' <span class="m">· '+s.casas+' casas · '+s.ins+' insumos</span></div>'
+   +'<div class="ps-kc-f"><span class="ps-av">'+restricaoEsc(psIni(s.resp))+'</span><span class="m">'+restricaoEsc(s.resp||'sem responsável')+'</span><span class="ps-sp"></span><span class="m"'+(parado?' style="color:var(--bad);font-weight:600"':'')+'>'+s.d+' d</span><span class="ps-ar"><button class="ic" data-psfake aria-label="Voltar um status"'+(s.etapa<=1?' disabled':'')+'>‹</button><button class="ic" data-psfake aria-label="Avançar um status"'+(s.etapa>=6?' disabled':'')+'>›</button></span></div>'
+   +(s.etapa===6?'<div class="ps-kc-f"><span class="m">'+s.d+' d na logística</span><span class="ps-sp"></span><button class="b sec sm" data-psfake>Arquivar</button></div>':'')
+   +((s.cot||s.oc)?'<div class="ps-chips">'+(s.cot?'<span class="chip">Cotação '+s.cot+'</span>':'')+(s.oc?'<span class="chip ok">OC '+s.oc+'</span>':'')+'</div>':'')+'</article>';
+}
+function psPainel(){
+  var abertas=PS_SOLS.filter(function(s){return s.etapa===0}),ped=PS_SOLS.filter(function(s){return s.etapa>0}),parados=ped.filter(function(s){return s.etapa<6&&s.d>=5});
+  var maisAntiga=Math.max.apply(null,abertas.map(function(s){return s.d}));
+  var ks=function(ico,val,txt,al){return '<button class="ps-ks'+(al?' al':'')+'" data-psfake><b>'+val+'</b><span>'+txt+'</span></button>'};
+  var strip='<div class="ps-kstrip">'+ks('',abertas.length,'solicitações abertas',false)+ks('',maisAntiga+' d','lista mais antiga sem pedido',maisAntiga>=5)+ks('',parados.length,'pedidos parados há 5 d ou mais',parados.length>0)+ks('',ped.length,'pedidos em andamento',false)+'</div>';
+  var att=[{c:'var(--st0)',t:'Rampa Paver · QD 04',s:'EMERGENCIAL, enviada há 6 d e ainda sem pedido completo',b:'Elaborar pedido'},{c:'var(--st5)',t:'Pedido 1731 parado em PEDIDO FEITO',s:'há 7 dias · ANA',b:'Avançar status'},{c:'var(--st5)',t:'Pedido 1720 sem nº da OC',s:'Status EM COTAÇÃO. Informe o número da OC no Acompanhamento.',b:'Ir ao acompanhamento'}];
+  var atn='<div class="ps-atn"><button class="ps-atn-h" data-psat aria-expanded="'+PS.atencao+'"><b>'+att.length+' pontos precisam de atenção</b><span class="m"> · '+restricaoEsc(att[0].t)+' e mais '+(att.length-1)+'</span><span class="ps-sp"></span><span class="m">'+(PS.atencao?'Fechar ▴':'Ver ▾')+'</span></button>'
+   +(PS.atencao?'<div class="ps-att">'+att.map(function(a){return '<div class="ps-att-i" style="--c:'+a.c+'"><i class="pt"></i><div class="ps-sp"><div class="t">'+restricaoEsc(a.t)+'</div><div class="m">'+restricaoEsc(a.s)+'</div></div><button class="b sm" data-psfake>'+a.b+'</button></div>'}).join('')+'</div>':'')+'</div>';
+  var fbar='<div class="card ps-fbar"><div class="ps-fbar-r"><div class="seg sm" role="group" aria-label="Visão do quadro"><button class="'+(PS.board==='pedidos'?'on':'')+'" data-psboard="pedidos">Por pedido</button><button class="'+(PS.board==='sol'?'on':'')+'" data-psboard="sol">Por solicitação</button></div><span class="ps-sp"></span><label class="ps-ck"><input type="checkbox" data-psfake> Só os meus</label><button class="b sec sm" data-psfiltros aria-expanded="'+PS.filtros+'">Filtros</button></div>'
+   +(PS.filtros?'<div class="ps-filtros">'+[['Material',PS_CATS],['Engenheiro',['GABRIEL','IURY','VIKTOR']],['Tipo de pedido',['REGULAR','EMERGENCIAL','COMPLEMENTO','REGULARIZAÇÃO']],['Responsável',['ANA','CAROLINE']],['Quadra',['01','04','05']]].map(function(f){return '<div class="campo"><label>'+f[0]+'</label><select><option value="">Todos</option>'+f[1].map(function(o){return '<option>'+o+'</option>'}).join('')+'</select></div>'}).join('')+'</div>':'')+'</div>';
+  var cols=PS_ETAPAS.map(function(n,i){
+    var itens=PS.board==='pedidos'
+      ? (i===0?abertas.map(function(s){return psCartaoSol(s,'<button class="b sm" data-psfake>Elaborar pedido ›</button>')}):ped.filter(function(s){return s.etapa===i}).map(psCartaoPed))
+      : PS_SOLS.filter(function(s){return s.etapa===i}).map(function(s){return psCartaoSol(s,'')});
+    var vazia=!itens.length;
+    return '<section class="ps-col'+(vazia?' vazia':'')+'" style="--c:var(--st'+i+')"><div class="ps-col-h"><i class="pt"></i><b>'+n+'</b><span class="qt">'+itens.length+'</span></div>'+(vazia?'':'<div class="ps-col-s">média '+Math.round(PS_SOLS.filter(function(s){return s.etapa===i}).reduce(function(a,s){return a+s.d},0)/Math.max(1,itens.length))+' d</div>')+itens.join('')+'</section>';
+  }).join('');
+  var quadro='<div class="card ps-qd"><div class="m" style="margin:0 0 8px">'+(PS.board==='pedidos'?'Arraste o pedido para o próximo status ou use as setas. Na primeira coluna ficam as listas que ainda não viraram pedido.':'Cada cartão é uma solicitação, na coluna do insumo menos avançado.')+' Colunas vazias ficam estreitas.</div><div class="ps-board">'+cols+'</div>'
+   +'<div class="ps-leg"><span><i style="background:var(--st0)"></i>lista enviada, sem pedido</span><span><i style="background:var(--st2)"></i>pedido feito até cotação aprovada</span><span><i style="background:var(--st5)"></i>OC emitida</span><span><i style="background:var(--st6)"></i>OC enviada para a logística</span></div></div>';
+  return strip+atn+fbar+quadro;
+}
+/* ---- Solicitar ---- */
+function psSolicitar(){
+  var cat=PS.cat, sel=PS.sel, n=Object.keys(sel).length;
+  var form='<div class="card"><h2>Nova solicitação</h2><div class="sub">Escolha o material e o tipo do pedido, depois clique nas casas. Arraste o mouse para marcar várias de uma vez.</div><div class="ps-form3">'
+   +'<div class="campo"><label>Material (kit)</label><select data-pscat>'+PS_CATS.map(function(c){return '<option'+(c===cat?' selected':'')+'>'+c+'</option>'}).join('')+'</select></div>'
+   +'<div class="campo"><label>Tipo de pedido</label><select>'+['REGULAR','EMERGENCIAL','COMPLEMENTO','REGULARIZAÇÃO'].map(function(t){return '<option>'+t+'</option>'}).join('')+'</select></div>'
+   +'<div class="campo"><label>Engenheiro(a)</label><input value="VIKTOR" autocomplete="off"></div><div class="campo"><label>Observação (opcional)</label><input autocomplete="off"></div></div>'
+   +'<details class="ps-dig"><summary>Prefere digitar as casas?</summary><div class="ps-dig-r"><textarea rows="2" placeholder="Ex.: 04-01 a 04-12, 05-03 ou QD 05"></textarea><button class="b sec" data-psfake>Adicionar à seleção</button></div></details></div>';
+  var qs=['01','04','05'];
+  var secs=qs.map(function(q){var l=PS_CASAS.filter(function(c){return c.q===q});
+    return '<section class="ps-quadra" id="psq-'+q+'"><div class="ps-q-h"><h3>Quadra '+q+'</h3><span class="m">'+l.length+' casas</span></div><div class="ps-casas">'+l.map(function(c){
+      var s=!!sel[c.cod],sk=!c.kit&&!c.ja;
+      return '<button class="ps-casa'+(s?' sel':'')+(c.ja?' ja':'')+(sk?' sk':'')+'" data-pscasa="'+c.cod+'" '+(c.ja?'disabled ':'')+'title="'+c.cod+' · '+c.tip+' · '+c.fac+(c.ja?' · já solicitada':sk?' · sem kit cadastrado':'')+'" aria-pressed="'+s+'"><b>'+c.lote+'</b><small>'+c.tip.slice(0,2)+c.tip.slice(3,4)+'</small></button>'}).join('')+'</div></section>'}).join('');
+  var mapa='<div class="card ps-mapa"><div class="ps-bh"><div><h2>Casas de '+restricaoEsc(cat)+'</h2><div class="m">Clique para selecionar. Use a régua de quadras para navegar.</div></div><span class="ps-sp"></span><div class="ps-leg" style="margin:0"><span><i class="lg-d"></i>disponível</span><span><i class="lg-s"></i>selecionada</span><span><i class="lg-j"></i>já solicitada</span><span><i class="lg-k"></i>sem kit cadastrado</span></div></div>'
+   +'<div class="ps-rail"><span class="m" style="white-space:nowrap">Ir para a quadra</span>'+qs.map(function(q){return '<button class="ps-rq" data-psir="psq-'+q+'">'+q+'</button>'}).join('')+'</div>'+secs+'</div>';
+  var barra='<div class="ps-selbar" id="ps-selbar">'+psBarraSel()+'</div>';
+  return form+mapa+barra;
+}
+function psBarraSel(){
+  var n=Object.keys(PS.sel).length;
+  if(!n)return '<span class="m">Nenhuma casa selecionada. Clique ou arraste sobre o mapa.</span>';
+  return '<div class="ps-sb-i"><b class="ps-sb-n">'+n+'</b><span>'+(n===1?'casa selecionada':'casas selecionadas')+'</span></div><span class="ps-sp"></span><button class="b sec" data-pslimpar>Limpar seleção</button><button class="b" data-psfake>Gerar lista de material</button>';
+}
+/* ---- Acompanhamento ---- */
+function psAcomp(){
+  var sit=PS.acompSit, lista=PS_SOLS.filter(function(s){return sit==='andamento'?s.etapa<6:sit==='arquivadas'?s.etapa===6:false});
+  var seg='<div class="seg sm" role="group" aria-label="Situação">'+[['andamento','Em andamento'],['arquivadas','Arquivadas'],['canceladas','Canceladas']].map(function(x){var n=x[0]==='andamento'?PS_SOLS.filter(function(s){return s.etapa<6}).length:x[0]==='arquivadas'?PS_SOLS.filter(function(s){return s.etapa===6}).length:0;return '<button class="'+(sit===x[0]?'on':'')+'" data-psacomp="'+x[0]+'">'+x[1]+' <span style="opacity:.7">'+n+'</span></button>'}).join('')+'</div>';
+  var barra='<div class="card ps-fbar"><div class="ps-fbar-r">'+seg+'<div class="busca" style="flex:1 1 240px;min-width:200px"><input placeholder="Buscar por casa (04-03), material, engenheiro ou nº do pedido" autocomplete="off" aria-label="Buscar"></div><button class="b sec sm" data-psfake>Filtros</button></div></div>';
+  var cards=lista.map(function(s){
+    var cs=s.casas, trilha=PS_ETAPAS.map(function(e,i){return '<i title="'+e+'" class="'+(i<s.etapa?'f':i===s.etapa?'a':'')+'" style="--c:var(--st'+i+')"></i>'}).join('');
+    return '<div class="ps-sol" style="--c:'+psCor(s.cat)+'"><div class="ps-sc-top"><span class="ps-tag"><i></i>'+restricaoEsc(s.cat)+'</span><b>'+restricaoEsc(s.faixa)+'</b><span class="m">'+cs+' casas · '+restricaoEsc(s.eng)+' · há '+s.d+' d</span>'+psChipTipo(s.tipo)+'<span class="ps-sp"></span><button class="b sec sm" data-psfake>Detalhes</button></div>'
+     +'<div class="ps-trk" role="img" aria-label="Status: '+PS_ETAPAS[s.etapa]+'">'+trilha+'</div><div class="ps-trk-l">'+psChipEst(s.etapa)+'<span class="m">etapa '+(s.etapa+1)+' de 7</span></div><div class="m">'+PS_FRASES[s.etapa]+'</div>'
+     +(s.num?'<div class="ps-ped"><span class="chip">Pedido UAU <b class="cod">'+s.num+'</b></span>'+(s.cot?'<label class="ps-in">Cotação <input value="'+s.cot+'"></label>':'')+(s.etapa>=5?'<label class="ps-in">OC <input value="'+(s.oc||'')+'" placeholder="nº da OC"></label>':'')+'</div>':'')+'</div>'}).join('');
+  return barra+'<div class="card" style="padding-top:6px"><h2>'+lista.length+' '+(lista.length===1?'solicitação':'solicitações')+'</h2>'+(cards||'<div class="vazio">Nada nesta lista.</div>')+'</div>';
+}
+/* ---- Lista de Materiais ---- */
+function psLista(){
+  var fila=PS_SOLS.filter(function(s){return s.etapa===0||s.etapa===1}), i=Math.min(PS.lm,fila.length-1), s=fila[i];
+  var left='<aside class="card ps-fila" aria-label="Solicitações para pedir"><div><h2>Para pedir</h2><div class="sub" style="margin-bottom:6px">Escolha a solicitação (ou junte várias) para ver a lista de materiais.</div></div><div class="ps-fila-it">'+fila.map(function(x,k){
+    return '<button class="ps-fi'+(k===i?' on':'')+'" data-pslm="'+k+'" style="--c:'+psCor(x.cat)+'"><div class="ps-fi-t"><span class="ps-tag"><i></i>'+restricaoEsc(x.cat)+'</span>'+(x.tipo!=='REGULAR'?psChipTipo(x.tipo):'')+'</div><div class="ps-fi-n">'+restricaoEsc(x.faixa)+'</div><div class="m">'+x.casas+' casas · '+restricaoEsc(x.eng)+' · há '+x.d+' d</div></button>'}).join('')+'</div></aside>';
+  var itens=PS_INSUMOS.slice(0,s.cat==='Bancada'?4:3).map(function(x){return [x[0],x[1],x[2],Math.round(x[3]*s.casas*100)/100]});
+  if(s.cat==='Bancada')itens=PS_INSUMOS.slice(6,10).map(function(x){return [x[0],x[1],x[2],Math.round(x[3]*s.casas*100)/100]});
+  var det='<div><div class="card"><div class="ps-bh"><div><h2>'+restricaoEsc(s.cat)+' · '+restricaoEsc(s.faixa)+'</h2><div class="m">'+s.casas+' casas · eng. '+restricaoEsc(s.eng)+' · '+psChipTipo(s.tipo)+'</div></div><span class="ps-sp"></span><button class="b sec" data-psfake>Copiar lista</button></div>'
+   +'<div class="tab" style="margin-top:10px"><table><thead><tr><th>Código</th><th>Descrição</th><th>Un.</th><th class="n">Quantidade</th><th class="n">Casas</th></tr></thead><tbody>'+itens.map(function(x){return '<tr><td class="cod">'+x[0]+'</td><td>'+restricaoEsc(x[1])+'</td><td>'+x[2]+'</td><td class="n">'+x[3].toLocaleString('pt-BR')+'</td><td class="n">'+s.casas+'</td></tr>'}).join('')+'</tbody></table></div>'
+   +'<div class="ps-nums"><div class="campo"><label>Nº do pedido no UAU</label><input placeholder="ex.: 1740" autocomplete="off"></div><div class="campo"><label>Responsável pelo pedido</label><input value="ANA" autocomplete="off"></div><div class="campo" style="justify-content:flex-end"><button class="b" data-psfake>Registrar pedido</button></div></div></div></div>';
+  return '<div class="ps-mestre">'+left+det+'</div>';
+}
+/* ---- Kits (Cadastro de Kits) ---- */
+function psKits(){
+  var cat=PS.cat, sub=PS.kitsSub;
+  var cab='<div class="card" style="--c:'+psCor(cat)+';padding:12px 16px"><div class="ps-bh" style="margin-bottom:0;gap:8px 10px"><label class="ps-in" style="margin:0">Categoria <select data-pscat style="width:auto;min-width:200px">'+PS_CATS.map(function(c){return '<option'+(c===cat?' selected':'')+'>'+c+'</option>'}).join('')+'</select></label><h2 style="font-size:17px">'+restricaoEsc(cat)+'</h2><span class="chip">'+PS_KITS.length+' kits</span><span class="chip ok">'+PS_CASAS.filter(function(c){return c.kit}).length+' casas com kit</span><span class="chip warn">'+PS_CASAS.filter(function(c){return !c.kit}).length+' sem kit</span><span class="ps-sp"></span><label class="ps-in" style="margin:0">Texto no pedido <input value="ÀS BANCADAS" style="width:180px"></label></div>'
+   +'<div class="ps-bh" style="margin:10px 0 0"><div class="seg sm" role="group" aria-label="Seção de kits">'+[['kits','Kits'],['mapa','Mapa de casas'],['casas','Casas'],['insumos','Insumos']].map(function(x){return '<button class="'+(sub===x[0]?'on':'')+'" data-pskits="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><span class="ps-sp"></span>'+(sub==='kits'?'<button class="b sm" data-psfake>+ Novo kit</button>':sub==='mapa'?'<button class="b sec sm" data-psfake>Vincular pelas regras</button>':sub==='insumos'?'<button class="b sm" data-psfake>+ Novo insumo</button>':'')+'</div></div>';
+  var corpo=sub==='mapa'?psKitsMapa():sub==='casas'?psKitsCasas():sub==='insumos'?psKitsInsumos():psKitsLista();
+  return cab+corpo;
+}
+function psKitsLista(){
+  return '<div class="card" style="padding:12px 14px"><div class="ps-bh" style="margin-bottom:8px"><div class="busca" style="flex:1 1 260px"><input placeholder="Buscar kit, regra ou insumo" autocomplete="off" aria-label="Buscar kit"></div><button class="b sec sm" data-psfake>Abrir insumos de todos</button><button class="b sec sm" data-psfake>Fechar todos</button></div>'
+   +'<div class="tab"><table class="ps-tk"><thead><tr><th></th><th>Kit</th><th>Regra</th><th class="n">Insumos</th><th class="n">Casas</th><th></th></tr></thead><tbody>'+PS_KITS.map(function(k){
+     return '<tr style="--c:'+k.cor+'"><td class="kb"><button class="ic" data-psfake aria-label="Ver insumos">▸</button></td><td><b class="kit-n">'+restricaoEsc(k.nome)+'</b> <span class="chip rev">v'+k.v+' · Rev. '+k.rev+'</span><div style="margin-top:3px"><span class="chip '+k.cls+'">'+k.est+'</span></div></td><td class="m">'+restricaoEsc(k.regra)+'</td><td class="n">'+k.ins+'</td><td class="n">'+k.casas+'</td><td style="white-space:nowrap"><button class="b sec sm" data-psfake>Editar</button> <button class="ic" data-psfake title="Duplicar kit" aria-label="Duplicar">⧉</button></td></tr>'}).join('')+'</tbody></table></div></div>';
+}
+function psKitsMapa(){
+  var leg='<aside class="ps-legk" aria-label="Legenda dos kits"><div><b>Legenda</b><div class="m">'+PS_KITS.length+' kits · clique para destacar no mapa</div></div>'
+   +'<div class="ps-lg-i" style="--kc:var(--st5)"><span class="ps-sw nok">—</span><span class="t"><b>Sem kit</b><span class="m"> nenhuma regra pega esta casa</span></span><b>'+PS_CASAS.filter(function(c){return !c.kit}).length+'</b></div>'
+   +PS_KITS.map(function(k){return '<div class="ps-lg-i" style="--kc:'+k.cor+'"><span class="ps-sw">'+k.c+'</span><span class="t">'+restricaoEsc(k.nome.replace('KIT BANCADA: ',''))+'</span><b>'+k.casas+'</b></div>'}).join('')+'</aside>';
+  var secs=['01','04','05'].map(function(q){var l=PS_CASAS.filter(function(c){return c.q===q});
+    return '<section class="ps-quadra"><div class="ps-q-h"><h3>Quadra '+q+'</h3><span class="m">'+l.length+' casas</span></div><div class="ps-casas">'+l.map(function(c){var k=PS_KITS[(+c.kit||0)-1];
+      return '<button class="ps-casa'+(k?' k':' sk2')+(c.ja?' ja':'')+'" '+(k?'style="--kc:'+k.cor+'"':'')+' data-psfake title="'+c.cod+' · '+c.tip+'"><b>'+c.lote+'</b><small>'+(k?k.c:'—')+'</small></button>'}).join('')+'</div></section>'}).join('');
+  return '<div class="card"><div class="ps-bh"><div><h2>Casas de '+restricaoEsc(PS.cat)+'</h2><div class="m">Clique ou arraste para escolher casas e aplique um kit na barra de baixo.</div></div></div><div class="ps-mapa-grid">'+leg+'<div>'+secs+'</div></div></div>';
+}
+function psKitsCasas(){
+  var cont=function(a){var m={};PS_CASAS.forEach(function(c){var x=c[a]||'(vazio)';m[x]=(m[x]||0)+1});return Object.keys(m).map(function(k){return '<span class="chip">'+restricaoEsc(k)+' · '+m[k]+'</span>'}).join(' ')};
+  return '<div class="card"><div class="ps-bh" style="margin-bottom:6px"><div><h2>Casas</h2><div class="sub" style="margin:0">A planilha com todas as casas é a base das regras dos kits: lote, tipologia, fachada, gourmet, piscina e kit vendido.</div></div></div>'
+   +'<div class="ps-kp"><div><b>'+PS_CASAS.length+'</b><span>casas</span></div><div><b>3</b><span>quadras</span></div><div><b>3</b><span>tipologias</span></div></div>'
+   +[['Tipologia','tip'],['Fachada','fac'],['Gourmet','gourmet'],['Piscina','piscina']].map(function(x){return '<div style="margin:4px 0"><span class="m" style="display:inline-block;min-width:92px">'+x[0]+'</span>'+cont(x[1])+'</div>'}).join('')
+   +'<div class="ps-passo"><label>Atualizar pela planilha de casas (.xlsx)</label><input type="file" disabled></div></div>'
+   +'<div class="card"><div class="ps-bh" style="margin-bottom:8px"><h2>Lista de casas</h2><span class="ps-sp"></span><div class="busca" style="flex:0 1 260px"><input placeholder="Buscar casa ou valor" autocomplete="off"></div></div><div class="tab" style="max-height:380px"><table><thead><tr><th>Casa</th><th>Tipologia</th><th>Fachada</th><th>Gourmet</th><th>Piscina</th><th>Kit vendido</th></tr></thead><tbody>'
+   +PS_CASAS.slice(0,24).map(function(c){return '<tr><td class="cod">'+c.cod+'</td><td>'+c.tip+'</td><td>'+c.fac+'</td><td>'+(c.gourmet||'—')+'</td><td>'+c.piscina+'</td><td>'+(c.gourmet?c.gourmet+' + MURO EM TEXTURA':'PADRÃO')+'</td></tr>'}).join('')+'</tbody></table></div><div class="m" style="margin-top:6px">Mostrando 24 de '+PS_CASAS.length+'.</div></div>';
+}
+function psKitsInsumos(){
+  return '<div class="card"><div class="ps-bh" style="margin-bottom:6px"><div><h2>Catálogo de insumos</h2><div class="sub" style="margin:0">Os insumos do UAU mais os que você cadastrou à mão. Os kits e os pedidos extras buscam aqui pelo código ou pela descrição.</div></div><span class="ps-sp"></span><div class="busca" style="flex:0 1 280px"><input placeholder="Buscar por código ou descrição" autocomplete="off"></div></div>'
+   +'<div class="tab" style="max-height:440px"><table><thead><tr><th>Código</th><th>Descrição</th><th>Un.</th><th>Origem</th></tr></thead><tbody>'+PS_INSUMOS.map(function(x,i){return '<tr><td class="cod">'+x[0]+'</td><td>'+restricaoEsc(x[1])+'</td><td>'+x[2]+'</td><td>'+(i>7?'<span class="chip acc">à mão</span>':'<span class="chip">UAU</span>')+'</td></tr>'}).join('')+'</tbody></table></div>'
+   +'<div class="ps-passo"><label>Atualizar pelo catálogo do UAU, aba FF (.xlsx)</label><input type="file" disabled><div class="m" style="margin-top:4px">Insumos novos são acrescentados e os existentes são atualizados pelo código.</div></div></div>';
+}
+document.addEventListener('click',function(e){
+  var t=e.target.closest&&e.target.closest('[data-psub],[data-psfake],[data-psat],[data-psboard],[data-psfiltros],[data-pscasa],[data-pslimpar],[data-psir],[data-psacomp],[data-pslm],[data-pskits]');if(!t||CURRENT_SCREEN!=='pedidos')return;
+  if(t.hasAttribute('data-psub')){PS.sub=t.dataset.psub;renderOutras();window.scrollTo(0,0);return}
+  if(t.hasAttribute('data-psfake')){toast('Exemplo: esta ação ainda não faz nada.');return}
+  if(t.hasAttribute('data-psat')){PS.atencao=!PS.atencao}
+  else if(t.hasAttribute('data-psboard')){PS.board=t.dataset.psboard}
+  else if(t.hasAttribute('data-psfiltros')){PS.filtros=!PS.filtros}
+  else if(t.hasAttribute('data-pscasa')){var c=t.dataset.pscasa;if(PS.sel[c])delete PS.sel[c];else PS.sel[c]=1;t.classList.toggle('sel');t.setAttribute('aria-pressed',!!PS.sel[c]);var b=document.getElementById('ps-selbar');if(b)b.innerHTML=psBarraSel();return}
+  else if(t.hasAttribute('data-pslimpar')){PS.sel={}}
+  else if(t.hasAttribute('data-psir')){var el=document.getElementById(t.dataset.psir);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return}
+  else if(t.hasAttribute('data-psacomp')){PS.acompSit=t.dataset.psacomp}
+  else if(t.hasAttribute('data-pslm')){PS.lm=+t.dataset.pslm}
+  else if(t.hasAttribute('data-pskits')){PS.kitsSub=t.dataset.pskits}
+  renderOutras();
+});
+document.addEventListener('change',function(e){
+  if(e.target.matches&&e.target.matches('[data-pscat]')&&CURRENT_SCREEN==='pedidos'){PS.cat=e.target.value;PS.sel={};renderOutras()}
 });
 /* ---------- tela Cadastros ---------- */
 var CAD_ABERTO={};
